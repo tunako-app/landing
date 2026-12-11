@@ -11,7 +11,7 @@ export function Footer() {
             <span className="text-lg font-bold tracking-tight">Tunako</span>
           </div>
           <p className="mt-3 text-sm text-muted-foreground">
-            A planned suite of twelve business apps, made by the team behind Invoicerr. Nothing to install yet.
+            A planned suite of sixteen business apps, made by the team behind Invoicerr. Nothing to install yet.
           </p>
         </div>
         <nav aria-label="Footer" className="flex flex-wrap gap-x-8 gap-y-2 text-sm">

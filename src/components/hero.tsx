@@ -6,7 +6,7 @@ import { apps, appsOfFamily, familyOrder, families, GITHUB_ORG, type TunakoApp }
 import { btnPrimary, btnSecondary } from '../lib/ui'
 import { ANG } from '../lib/geometry'
 
-const COLS = 3
+const COLS = 4
 const OPEN_AT = 0.9 // seconds: when the plane starts to open
 const ease = [0.22, 1, 0.36, 1] as const
 
@@ -73,7 +73,7 @@ function Signature() {
         <div className="absolute inset-0 flex items-center justify-center">
           <div className="origin-center" style={{ rotate: `${ANG}deg` }}>
             <motion.div
-              className="grid w-[63cqw] grid-cols-3"
+              className="grid w-[68cqw] grid-cols-4"
               initial={animated ? { gap: '0cqw', scale: 0.92, opacity: 0 } : false}
               animate={{ gap: '3cqw', scale: 1, opacity: 1 }}
               transition={{
@@ -129,13 +129,13 @@ export function Hero() {
             Every tool a company runs on, cut from one piece.
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-8 text-ink-2">
-            Tunako is a planned suite of twelve business apps: chat, mail, documents, files, notes, tasks and the rest of the
+            Tunako is a planned suite of sixteen business apps: chat, mail, documents, files, notes, tasks and the rest of the
             office. One account, one look, and links between the apps instead of copies.
           </p>
           <p className="mt-3 max-w-xl text-[15px] font-semibold">Nothing to install yet: the apps are planned.</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a href="#apps" className={btnPrimary}>
-              See the twelve apps
+              See the sixteen apps
               <ArrowDown size={18} strokeWidth={2} aria-hidden="true" />
             </a>
             <a href={GITHUB_ORG} className={btnSecondary}>
