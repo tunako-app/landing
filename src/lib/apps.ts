@@ -26,6 +26,7 @@ export const familyOrder: FamilyId[] = ['corail', 'algue', 'sable', 'anemone']
 
 export const GITHUB_ORG = 'https://github.com/tunako-app'
 export const repoUrl = (id: string) => `${GITHUB_ORG}/${id}`
+export const PLATFORM_NOTE = 'the shared contracts, packages and dev stack'
 export const asset = (path: string) => `${import.meta.env.BASE_URL}${path}`
 
 export const appsOfFamily = (family: FamilyId) => apps.filter((a) => a.family === family)

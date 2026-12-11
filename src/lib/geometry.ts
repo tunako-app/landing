@@ -73,6 +73,21 @@ export const APP_PIECES: Record<string, Piece[]> = {
   ],
   home: [...homeGrid, P([R(-B, -55 - G, -B, -55 - G)], true, [0, -S])],
   expenses: [P([R(-B, 55 - G, -B, B)]), P([R(55 + G, B, -B, B)], true, [0, S])],
+  crm: [
+    P([R(-B, -75 - G, -B, B)]),
+    P([R(-75 + G, -G, -B, B)]),
+    P([R(G, 75 - G, -B, B)]),
+    P([R(75 + G, B, -B, B)], true, [0, -S]),
+  ],
+  forms: [
+    P([R(-B, -40 - G, -B, -55 - G)]),
+    P([R(-40 + G, B, -B, -55 - G)]),
+    P([R(-B, -40 - G, -55 + G, 55 - G)]),
+    P([R(-B, -40 - G, 55 + G, B)]),
+    P([R(-40 + G, B, 55 + G, B)]),
+    P([R(-40 + G, B, -55 + G, 55 - G)], true, [S, 0]),
+  ],
+  sign: [P([R(-B, B, -B, 70 - G)]), P([R(-B, B, 70 + G, B)], true, [S, 0])],
   people: [
     P([R(-B, -55 - G, -B, B)]),
     P([R(55 + G, B, -B, B)]),
