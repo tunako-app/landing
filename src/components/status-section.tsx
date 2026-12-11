@@ -22,7 +22,7 @@ export function StatusSection() {
             Status, honestly
           </h2>
           <p className="mt-4 max-w-2xl text-lg leading-8 text-ink-2">
-            Tunako is a plan with fifteen app repositories, not a product. Here is exactly where it stands.
+            Tunako is a plan with sixteen app repositories, not a product. Here is exactly where it stands.
           </p>
         </Reveal>
         <Reveal delay={0.05}>
@@ -44,7 +44,7 @@ export function StatusSection() {
           <div className="mt-14 flex flex-wrap items-end justify-between gap-4">
             <div>
               <h3 className="heading text-2xl">The repositories</h3>
-              <p className="mt-1 text-[15px] text-ink-2">Fifteen apps, the shared platform, the brand and this page. All public.</p>
+              <p className="mt-1 text-[15px] text-ink-2">Sixteen apps, the shared platform, the brand and this page. All public.</p>
             </div>
             <a href={GITHUB_ORG} className={btnSecondary}>
               <GithubIcon className="h-[18px] w-[18px]" />

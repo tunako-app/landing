@@ -1,6 +1,6 @@
 # Tunako landing page
 
-The one-page site for [Tunako](https://github.com/tunako-app), a planned suite of fifteen business apps by the
+The one-page site for [Tunako](https://github.com/tunako-app), a planned suite of sixteen business apps by the
 team behind [Invoicerr](https://invoicerr.app). The apps are planned: the page says so plainly and claims no
 feature, date, price or customer.
 

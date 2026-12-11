@@ -210,6 +210,19 @@
       "mark": "The photo on the badge."
     },
     {
+      "id": "devices",
+      "name": "Tunako Devices",
+      "family": "anemone",
+      "replaces": "Active Directory, Microsoft Intune, Jamf",
+      "line": "Company computers, set up and signed in with Tunako ID.",
+      "scope": [
+        "Enroll the organization's Windows, macOS and Linux computers",
+        "Sign in to a company computer with your Tunako ID account",
+        "Policies, disk encryption, updates and software, applied the same way on every machine"
+      ],
+      "mark": "A laptop and a phone; the phone checks in."
+    },
+    {
       "id": "sign",
       "name": "Tunako Sign",
       "family": "anemone",

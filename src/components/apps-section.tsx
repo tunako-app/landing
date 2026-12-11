@@ -58,7 +58,7 @@ export function AppsSection() {
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 md:py-28">
         <Reveal>
           <h2 id="apps-title" className="heading text-4xl leading-[1.1] sm:text-5xl">
-            Fifteen apps, four families
+            Sixteen apps, four families
           </h2>
           <p className="mt-4 max-w-2xl text-lg leading-8 text-ink-2">
             Each app is named for what it does and is planned to stand in for tools you pay for today. Every mark is the same plane,

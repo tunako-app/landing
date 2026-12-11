@@ -103,6 +103,11 @@ export const APP_PIECES: Record<string, Piece[]> = {
     P([R(-B, -30 - G, 60 + G, B)]),
     P([R(-B, -30 - G, -60 + G, 60 - G)], true, [-S, 0]),
   ],
+  devices: [
+    P([R(-B, 40 - G, -B, 50 - G)]),
+    P([R(-B, B, 50 + G, B)]),
+    P([R(40 + G, B, -B, 50 - G)], true, [0, -S]),
+  ],
 }
 
 /** A slide in the rotated frame, as a shift on screen. */
